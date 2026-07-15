@@ -1,0 +1,13 @@
+{
+  "dependencies": [
+    "langchain",
+    "langchain-core",
+    "langchain-openrouter",
+    "langgraph",
+    "."
+  ],
+  "graphs": {
+    "agent": "./main.py:agent"
+  },
+  "env": ".env"
+}
